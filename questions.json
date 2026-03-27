@@ -1,0 +1,292 @@
+[
+  {
+    "id": "q001",
+    "content": "最不能接受的事情",
+    "enabled": true
+  },
+  {
+    "id": "q002",
+    "content": "最贵但还能接受购买的东西",
+    "enabled": true
+  },
+  {
+    "id": "q003",
+    "content": "最适合拿来送礼的东西",
+    "enabled": true
+  },
+  {
+    "id": "q004",
+    "content": "最让人害怕的事情",
+    "enabled": true
+  },
+  {
+    "id": "q005",
+    "content": "最适合深夜做的事情",
+    "enabled": true
+  },
+  {
+    "id": "q006",
+    "content": "最值得花时间学习的技能",
+    "enabled": true
+  },
+  {
+    "id": "q007",
+    "content": "最解压的事情",
+    "enabled": true
+  },
+  {
+    "id": "q008",
+    "content": "最不想遇到的工作情况",
+    "enabled": true
+  },
+  {
+    "id": "q009",
+    "content": "在现实生活中最不能接受的事情",
+    "enabled": true
+  },
+  {
+    "id": "q010",
+    "content": "如果发生会让人最崩溃的情况",
+    "enabled": true
+  },
+  {
+    "id": "q011",
+    "content": "会让人感觉最尴尬的社交场景",
+    "enabled": true
+  },
+  {
+    "id": "q012",
+    "content": "会让人瞬间暴怒的具体行为",
+    "enabled": true
+  },
+  {
+    "id": "q013",
+    "content": "在公共场合最丢脸的事情",
+    "enabled": true
+  },
+  {
+    "id": "q014",
+    "content": "会让人长期后悔的选择",
+    "enabled": true
+  },
+  {
+    "id": "q015",
+    "content": "对人生影响最严重的事件",
+    "enabled": true
+  },
+  {
+    "id": "q016",
+    "content": "最让人难以释怀的一件事情",
+    "enabled": true
+  },
+  {
+    "id": "q017",
+    "content": "会让人彻底失去信任的行为",
+    "enabled": true
+  },
+  {
+    "id": "q018",
+    "content": "会让人感到最孤独的时刻",
+    "enabled": true
+  },
+  {
+    "id": "q019",
+    "content": "在恋爱中最不能接受的行为",
+    "enabled": true
+  },
+  {
+    "id": "q020",
+    "content": "朋友之间最过分的一种行为",
+    "enabled": true
+  },
+  {
+    "id": "q021",
+    "content": "会让友情彻底破裂的事情",
+    "enabled": true
+  },
+  {
+    "id": "q022",
+    "content": "最容易伤害他人的一句话",
+    "enabled": true
+  },
+  {
+    "id": "q023",
+    "content": "最难原谅的背叛行为",
+    "enabled": true
+  },
+  {
+    "id": "q024",
+    "content": "家人之间最无法接受的行为",
+    "enabled": true
+  },
+  {
+    "id": "q025",
+    "content": "会让人对朋友彻底失望的瞬间",
+    "enabled": true
+  },
+  {
+    "id": "q026",
+    "content": "在关系中最自私的一种表现",
+    "enabled": true
+  },
+  {
+    "id": "q027",
+    "content": "最容易引发争吵的一件小事",
+    "enabled": true
+  },
+  {
+    "id": "q028",
+    "content": "会让人立刻疏远对方的行为",
+    "enabled": true
+  },
+  {
+    "id": "q029",
+    "content": "在什么程度下谎言是可以接受的",
+    "enabled": true
+  },
+  {
+    "id": "q030",
+    "content": "一件事情的道德底线有多低",
+    "enabled": true
+  },
+  {
+    "id": "q031",
+    "content": "什么行为可以被认为是正义的",
+    "enabled": true
+  },
+  {
+    "id": "q032",
+    "content": "在什么情况下自私是合理的",
+    "enabled": true
+  },
+  {
+    "id": "q033",
+    "content": "什么样的错误最值得被原谅",
+    "enabled": true
+  },
+  {
+    "id": "q034",
+    "content": "什么情况下可以背叛原则",
+    "enabled": true
+  },
+  {
+    "id": "q035",
+    "content": "什么行为最接近不道德",
+    "enabled": true
+  },
+  {
+    "id": "q036",
+    "content": "在什么程度下可以选择沉默",
+    "enabled": true
+  },
+  {
+    "id": "q037",
+    "content": "什么行为最容易引发道德争议",
+    "enabled": true
+  },
+  {
+    "id": "q038",
+    "content": "什么样的选择最考验人性",
+    "enabled": true
+  },
+  {
+    "id": "q039",
+    "content": "给多少钱可以接受去做这件事",
+    "enabled": true
+  },
+  {
+    "id": "q040",
+    "content": "一件事情的性价比有多高",
+    "enabled": true
+  },
+  {
+    "id": "q041",
+    "content": "花钱之后最容易后悔的事情",
+    "enabled": true
+  },
+  {
+    "id": "q042",
+    "content": "一份工作带来的痛苦程度",
+    "enabled": true
+  },
+  {
+    "id": "q043",
+    "content": "为了利益可以做到什么程度",
+    "enabled": true
+  },
+  {
+    "id": "q044",
+    "content": "一次失败带来的经济压力",
+    "enabled": true
+  },
+  {
+    "id": "q045",
+    "content": "一件事情是否值得投入时间",
+    "enabled": true
+  },
+  {
+    "id": "q046",
+    "content": "一种选择带来的长期收益",
+    "enabled": true
+  },
+  {
+    "id": "q047",
+    "content": "为了赚钱可以接受的底线",
+    "enabled": true
+  },
+  {
+    "id": "q048",
+    "content": "一次机会的价值有多大",
+    "enabled": true
+  },
+  {
+    "id": "q049",
+    "content": "如果发生会有多离谱的事情",
+    "enabled": true
+  },
+  {
+    "id": "q050",
+    "content": "一件事情的中二程度有多高",
+    "enabled": true
+  },
+  {
+    "id": "q051",
+    "content": "会让人社死到极致的行为",
+    "enabled": true
+  },
+  {
+    "id": "q052",
+    "content": "一件事情的搞笑程度有多强",
+    "enabled": true
+  },
+  {
+    "id": "q053",
+    "content": "会被全网吐槽的离谱行为",
+    "enabled": true
+  },
+  {
+    "id": "q054",
+    "content": "适合拿来当段子的事情",
+    "enabled": true
+  },
+  {
+    "id": "q055",
+    "content": "一件事情有多荒谬",
+    "enabled": true
+  },
+  {
+    "id": "q056",
+    "content": "会让人觉得不可思议的情况",
+    "enabled": true
+  },
+  {
+    "id": "q057",
+    "content": "一件事情的戏剧化程度",
+    "enabled": true
+  },
+  {
+    "id": "q058",
+    "content": "如果发生会让人笑疯的事情",
+    "enabled": true
+  }
+]

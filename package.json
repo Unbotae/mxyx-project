@@ -1,0 +1,14 @@
+{
+  "name": "order-game-server",
+  "version": "1.0.0",
+  "description": "蛛丝模式网页游戏服务端",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3"
+  }
+}
